@@ -1,0 +1,54 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14082e"/>
+      <stop offset="50%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="14" result="c"/><feMerge><feMergeNode in="c"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="980" cy="120" r="200" fill="#7c3aed" opacity="0.18"/>
+  <circle cx="200" cy="540" r="240" fill="#4c1d95" opacity="0.16"/>
+
+  <g opacity="0.06" stroke="#fff" stroke-width="1">
+    <line x1="0" y1="105" x2="1200" y2="105"/><line x1="0" y1="210" x2="1200" y2="210"/><line x1="0" y1="315" x2="1200" y2="315"/><line x1="0" y1="420" x2="1200" y2="420"/><line x1="0" y1="525" x2="1200" y2="525"/>
+    <line x1="200" y1="0" x2="200" y2="630"/><line x1="400" y1="0" x2="400" y2="630"/><line x1="600" y1="0" x2="600" y2="630"/><line x1="800" y1="0" x2="800" y2="630"/><line x1="1000" y1="0" x2="1000" y2="630"/>
+  </g>
+  <text x="64" y="96" font-family="Inter, sans-serif" font-size="16" font-weight="700" letter-spacing="3.2" fill="#c4b5fd" opacity="0.95">SPEC-DRIVEN DEVELOPMENT • 2026 • AI AGENTS</text>
+  <text x="64" y="158" font-family="Inter, sans-serif" font-size="54" font-weight="900" fill="#ffffff" letter-spacing="-1.5">Spec-Driven Development:</text>
+  <text x="64" y="214" font-family="Inter, sans-serif" font-size="54" font-weight="900" fill="#c4b5fd" letter-spacing="-1.5">ship with AI using</text>
+  <text x="64" y="270" font-family="Inter, sans-serif" font-size="54" font-weight="900" fill="#ffffff" letter-spacing="-1.5">executable specs</text>
+  <text x="64" y="320" font-family="Inter, sans-serif" font-size="18" fill="#f1f5f9" opacity="0.9">The spec as a versioned contract between humans and agents:</text>
+  <text x="64" y="348" font-family="Inter, sans-serif" font-size="18" fill="#f1f5f9" opacity="0.9">Kiro, Spec Kit and BMAD compared with a real workflow.</text>
+
+  <g transform="translate(760, 96)">
+    <rect x="0" y="0" width="380" height="440" rx="20" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.22"/>
+    <text x="26" y="44" font-family="Inter, sans-serif" font-size="14" font-weight="800" letter-spacing="2" fill="#ffffff" opacity="0.7">THE SDD LOOP</text>
+    <g font-family="monospace" font-size="16" font-weight="900">
+      <circle cx="48" cy="94" r="22" fill="#c4b5fd"/><text x="48" y="101" fill="#2e1065" text-anchor="middle">1</text>
+      <text x="84" y="101" fill="#ffffff">spec.md</text>
+      <text x="354" y="101" fill="#c4b5fd" text-anchor="end" opacity="0.8">what</text>
+      <circle cx="48" cy="176" r="22" fill="#a5b4fc"/><text x="48" y="183" fill="#1e1b4b" text-anchor="middle">2</text>
+      <text x="84" y="183" fill="#ffffff">plan.md</text>
+      <text x="354" y="183" fill="#a5b4fc" text-anchor="end" opacity="0.8">how</text>
+      <circle cx="48" cy="258" r="22" fill="#818cf8"/><text x="48" y="265" fill="#ffffff" text-anchor="middle">3</text>
+      <text x="84" y="265" fill="#ffffff">tasks.md</text>
+      <text x="354" y="265" fill="#818cf8" text-anchor="end" opacity="0.8">atomic</text>
+      <circle cx="48" cy="340" r="22" fill="#fbbf24"/><text x="48" y="347" fill="#422006" text-anchor="middle">4</text>
+      <text x="84" y="347" fill="#ffffff">code + tests</text>
+      <text x="354" y="347" fill="#fbbf24" text-anchor="end" opacity="0.85">verify</text>
+    </g>
+    <g stroke="#ffffff" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round">
+      <line x1="48" y1="118" x2="48" y2="150"/><line x1="48" y1="200" x2="48" y2="232"/><line x1="48" y1="282" x2="48" y2="314"/>
+    </g>
+    <g stroke="#ffffff" stroke-opacity="0.35" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M42 144 L48 152 L54 144"/><path d="M42 226 L48 234 L54 226"/><path d="M42 308 L48 316 L54 308"/>
+    </g>
+    <text x="26" y="408" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#ffffff" opacity="0.75">La spec es el contrato versionado.</text>
+  </g>
+</svg>

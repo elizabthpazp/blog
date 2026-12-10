@@ -1,0 +1,24 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="svelte">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0b04"/>
+      <stop offset="50%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#ff5722"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+
+  <g opacity="0.07" fill="#fff">
+    <circle cx="72" cy="72" r="5"/><circle cx="152" cy="72" r="5"/><circle cx="232" cy="72" r="5"/><circle cx="312" cy="72" r="5"/><circle cx="392" cy="72" r="5"/>
+    <circle cx="72" cy="152" r="5"/><circle cx="152" cy="152" r="5"/><circle cx="232" cy="152" r="5"/><circle cx="312" cy="152" r="5"/><circle cx="392" cy="152" r="5"/>
+    <circle cx="72" cy="392" r="5"/><circle cx="152" cy="392" r="5"/><circle cx="232" cy="392" r="5"/><circle cx="312" cy="392" r="5"/><circle cx="392" cy="392" r="5"/>
+  </g>
+  <circle cx="256" cy="256" r="158" fill="#ffffff" opacity="0.06"/>
+  <circle cx="256" cy="256" r="124" fill="#ffffff" opacity="0.08"/>
+
+  <g transform="translate(256, 226)">
+    <path d="M0 -140 C 46 -84 90 -62 90 -6 C 90 54 50 96 0 96 C -50 96 -90 54 -90 -6 C -90 -50 -64 -74 -42 -104 C -30 -70 -14 -58 -4 -72 C 8 -90 4 -118 0 -140 Z" fill="#ffffff"/>
+    <path d="M0 -56 C 24 -28 42 -16 42 12 C 42 42 22 62 0 62 C -22 62 -42 42 -42 12 C -42 -10 -26 -24 -14 -38 C -8 -22 0 -18 6 -26 C 14 -38 10 -50 0 -56 Z" fill="#FF3E00"/>
+  </g>
+  <text x="256" y="452" font-family="monospace" font-size="22" font-weight="900" fill="#ffffff" text-anchor="middle" opacity="0.95" letter-spacing="1">SVELTE 5</text>
+</svg>

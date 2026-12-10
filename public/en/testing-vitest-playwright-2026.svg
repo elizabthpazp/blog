@@ -1,0 +1,50 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="50%" stop-color="#14532d"/>
+      <stop offset="100%" stop-color="#FDB014"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="14" result="c"/><feMerge><feMergeNode in="c"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="980" cy="120" r="200" fill="#FDB014" opacity="0.18"/>
+  <circle cx="200" cy="540" r="240" fill="#14532d" opacity="0.16"/>
+
+  <g opacity="0.06" stroke="#fff" stroke-width="1">
+    <line x1="0" y1="105" x2="1200" y2="105"/><line x1="0" y1="210" x2="1200" y2="210"/><line x1="0" y1="315" x2="1200" y2="315"/><line x1="0" y1="420" x2="1200" y2="420"/><line x1="0" y1="525" x2="1200" y2="525"/>
+    <line x1="200" y1="0" x2="200" y2="630"/><line x1="400" y1="0" x2="400" y2="630"/><line x1="600" y1="0" x2="600" y2="630"/><line x1="800" y1="0" x2="800" y2="630"/><line x1="1000" y1="0" x2="1000" y2="630"/>
+  </g>
+  <text x="64" y="96" font-family="Inter, sans-serif" font-size="16" font-weight="700" letter-spacing="3.2" fill="#fbbf24" opacity="0.95">TESTING • 2026 • VITEST + PLAYWRIGHT</text>
+  <text x="64" y="158" font-family="Inter, sans-serif" font-size="54" font-weight="900" fill="#ffffff" letter-spacing="-1.5">Testing in 2026:</text>
+  <text x="64" y="214" font-family="Inter, sans-serif" font-size="54" font-weight="900" fill="#fbbf24" letter-spacing="-1.5">Vitest + Playwright:</text>
+  <text x="64" y="270" font-family="Inter, sans-serif" font-size="54" font-weight="900" fill="#ffffff" letter-spacing="-1.5">the new standard</text>
+  <text x="64" y="320" font-family="Inter, sans-serif" font-size="18" fill="#f1f5f9" opacity="0.9">Stable Browser Mode, real parallelism and Playwright MCP: the</text>
+  <text x="64" y="348" font-family="Inter, sans-serif" font-size="18" fill="#f1f5f9" opacity="0.9">test pyramid product teams actually use today.</text>
+
+  <g transform="translate(690, 150)">
+    <rect x="0" y="0" width="440" height="310" rx="20" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.22"/>
+    <text x="26" y="44" font-family="Inter, sans-serif" font-size="14" font-weight="800" letter-spacing="2" fill="#ffffff" opacity="0.7">THE 2026 PYRAMID</text>
+    <rect x="26" y="66" width="388" height="64" rx="14" fill="#fbbf24" opacity="0.96"/>
+    <text x="48" y="96" font-family="monospace" font-size="16" font-weight="900" fill="#422006">UNIT</text>
+    <text x="48" y="118" font-family="monospace" font-size="13" font-weight="700" fill="#422006" opacity="0.78">Vitest · jsdom · &lt;1s</text>
+    <text x="392" y="106" font-family="monospace" font-size="14" font-weight="900" fill="#422006" text-anchor="end" opacity="0.8">209 tests</text>
+    <rect x="26" y="142" width="388" height="64" rx="14" fill="#a3e635" opacity="0.95"/>
+    <text x="48" y="172" font-family="monospace" font-size="16" font-weight="900" fill="#1a2e05">COMPONENT</text>
+    <text x="48" y="194" font-family="monospace" font-size="13" font-weight="700" fill="#1a2e05" opacity="0.78">Vitest Browser Mode</text>
+    <text x="392" y="182" font-family="monospace" font-size="14" font-weight="900" fill="#1a2e05" text-anchor="end" opacity="0.8">Real Chromium</text>
+    <rect x="26" y="218" width="388" height="64" rx="14" fill="#ffffff" opacity="0.96"/>
+    <text x="48" y="248" font-family="monospace" font-size="16" font-weight="900" fill="#14532d">E2E</text>
+    <text x="48" y="270" font-family="monospace" font-size="13" font-weight="700" fill="#14532d" opacity="0.78">Playwright · 3 browsers</text>
+    <text x="392" y="258" font-family="monospace" font-size="14" font-weight="900" fill="#14532d" text-anchor="end" opacity="0.8">Parallel + sharding</text>
+  </g>
+  <g transform="translate(740, 490)">
+    <rect x="0" y="0" width="230" height="46" rx="12" fill="#ffffff" opacity="0.95"/>
+    <circle cx="24" cy="23" r="8" fill="#2EAD33"/>
+    <text x="44" y="29" font-family="Inter, sans-serif" font-size="14" font-weight="800" fill="#0b1220">Playwright MCP included</text>
+  </g>
+</svg>

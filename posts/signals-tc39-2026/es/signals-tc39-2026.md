@@ -275,22 +275,22 @@ watchEffect(() => {
 
 ```typescript
 // Angular / Preact: superficial. Mutar no notifica — hay que reemplazar.
-this.items.push(item);            // ❌ no dispara nada
-this.items = [...this.items, item]; // ✅ reemplaza la referencia
+this.items.push(item);            // MAL: no dispara nada
+this.items = [...this.items, item]; // BIEN: reemplaza la referencia
 
 // Vue / Svelte: profundo. Mutar sí notifica.
-cart.items.push(item);            // ✅ notifica
+cart.items.push(item);            // BIEN: notifica
 ```
 
 #### **2. Escribir estado dentro de un efecto crea bucles.** Es el error número uno al migrar. Un efecto que *escribe* en una signal que el propio efecto *lee* se realimenta indefinidamente.
 
 ```typescript
-// ❌ Bucle: el efecto lee `total` y escribe `total`.
+// MAL: el efecto lee `total` y escribe `total`.
 $effect(() => {
   total = items.length * 10;   // el efecto vuelve a dispararse
 });
 
-// ✅ Derivación: no hay efecto, no hay bucle posible.
+// BIEN: derivación, sin efecto ni bucle.
 let total = $derived(items.length * 10);
 ```
 
@@ -341,10 +341,10 @@ function Counter() {
 #### En el estado de página (routing, datos del servidor, visibilidad de un modal), un modelo pull-based con TanStack Query o con `useState` sigue siendo más simple y suficiente. Migrar a grano fino ahí es coste sin retorno.
 
 ```typescript
-// ❌ No necesitas signals para esto.
+// MAL: no necesitas signals para esto.
 const [isOpen, setIsOpen] = useState(false);
 
-// ✅ Tampoco aquí.
+// BIEN: tampoco aquí.
 const { data } = useQuery({ queryKey: ['posts'], queryFn: fetchPosts });
 ```
 

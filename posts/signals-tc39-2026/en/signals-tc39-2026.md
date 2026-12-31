@@ -275,22 +275,22 @@ watchEffect(() => {
 
 ```typescript
 // Angular / Preact: shallow. Mutating notifies nothing — you must replace.
-this.items.push(item);              // ❌ nothing fires
-this.items = [...this.items, item]; // ✅ replaces the reference
+this.items.push(item);              // WRONG: nothing fires
+this.items = [...this.items, item]; // RIGHT: replaces the reference
 
 // Vue / Svelte: deep. Mutating does notify.
-cart.items.push(item);              // ✅ notifies
+cart.items.push(item);              // RIGHT: notifies
 ```
 
 #### **2. Writing state inside an effect creates loops.** This is the number one mistake when migrating. An effect that *writes* to a signal it also *reads* feeds itself indefinitely.
 
 ```typescript
-// ❌ Loop: the effect reads `total` and writes `total`.
+// WRONG: the effect reads `total` and writes `total`.
 $effect(() => {
   total = items.length * 10;   // the effect fires again
 });
 
-// ✅ Derivation: no effect, so no loop is possible.
+// RIGHT: derivation, so no effect and no loop.
 let total = $derived(items.length * 10);
 ```
 
@@ -341,10 +341,10 @@ function Counter() {
 #### For page-level state (routing, server data, whether a modal is open), a pull-based model with TanStack Query or plain `useState` is still simpler and good enough. Migrating to fine-grained reactivity there is cost without return.
 
 ```typescript
-// ❌ You do not need signals for this.
+// WRONG: you do not need signals for this.
 const [isOpen, setIsOpen] = useState(false);
 
-// ✅ Nor here.
+// RIGHT: nor here.
 const { data } = useQuery({ queryKey: ['posts'], queryFn: fetchPosts });
 ```
 
